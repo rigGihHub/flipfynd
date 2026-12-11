@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-12-09T22:27:45.958559+00:00",
+  "checked_at": "2026-12-11T00:12:48.732190+00:00",
   "sources": [
+    {
+      "name": "ESPN eng.1 2026-12-11",
+      "ok": true
+    },
+    {
+      "name": "ESPN eng.1 2026-12-10",
+      "ok": true
+    },
     {
       "name": "ESPN eng.1 2026-12-09",
       "ok": true
@@ -10,11 +18,11 @@
       "ok": true
     },
     {
-      "name": "ESPN eng.1 2026-12-07",
+      "name": "ESPN esp.1 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN eng.1 2026-12-06",
+      "name": "ESPN esp.1 2026-12-10",
       "ok": true
     },
     {
@@ -26,11 +34,11 @@
       "ok": true
     },
     {
-      "name": "ESPN esp.1 2026-12-07",
+      "name": "ESPN ger.1 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN esp.1 2026-12-06",
+      "name": "ESPN ger.1 2026-12-10",
       "ok": true
     },
     {
@@ -42,11 +50,11 @@
       "ok": true
     },
     {
-      "name": "ESPN ger.1 2026-12-07",
+      "name": "ESPN ita.1 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN ger.1 2026-12-06",
+      "name": "ESPN ita.1 2026-12-10",
       "ok": true
     },
     {
@@ -58,11 +66,11 @@
       "ok": true
     },
     {
-      "name": "ESPN ita.1 2026-12-07",
+      "name": "ESPN fra.1 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN ita.1 2026-12-06",
+      "name": "ESPN fra.1 2026-12-10",
       "ok": true
     },
     {
@@ -74,11 +82,11 @@
       "ok": true
     },
     {
-      "name": "ESPN fra.1 2026-12-07",
+      "name": "ESPN uefa.champions 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN fra.1 2026-12-06",
+      "name": "ESPN uefa.champions 2026-12-10",
       "ok": true
     },
     {
@@ -90,11 +98,11 @@
       "ok": true
     },
     {
-      "name": "ESPN uefa.champions 2026-12-07",
+      "name": "ESPN usa.1 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN uefa.champions 2026-12-06",
+      "name": "ESPN usa.1 2026-12-10",
       "ok": true
     },
     {
@@ -106,11 +114,11 @@
       "ok": true
     },
     {
-      "name": "ESPN usa.1 2026-12-07",
+      "name": "ESPN ksa.1 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN usa.1 2026-12-06",
+      "name": "ESPN ksa.1 2026-12-10",
       "ok": true
     },
     {
@@ -122,11 +130,11 @@
       "ok": true
     },
     {
-      "name": "ESPN ksa.1 2026-12-07",
+      "name": "NHL 2026-12-11",
       "ok": true
     },
     {
-      "name": "ESPN ksa.1 2026-12-06",
+      "name": "NHL 2026-12-10",
       "ok": true
     },
     {
@@ -136,17 +144,121 @@
     {
       "name": "NHL 2026-12-08",
       "ok": true
-    },
-    {
-      "name": "NHL 2026-12-07",
-      "ok": true
-    },
-    {
-      "name": "NHL 2026-12-06",
-      "ok": true
     }
   ],
   "events": [
+    {
+      "status": "READY",
+      "player_name": "Alexandre Mendy",
+      "sport": "football",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T14:45:00+00:00",
+      "observed_at": null,
+      "source_name": "ESPN matchstatistik",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
+      "source_type": "sports_statistics",
+      "detail": "2 mål i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Alex Laferriere",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T02:30:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020498/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Quinton Byfield",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T02:30:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020498/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Jake Oettinger",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T00:30:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020497/boxscore",
+      "source_type": "official_league",
+      "detail": "30 räddningar, 100.0% och seger",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 30
+    },
+    {
+      "status": "READY",
+      "player_name": "Nico Hischier",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020496/boxscore",
+      "source_type": "official_league",
+      "detail": "3 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Arseny Gritsyuk",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020496/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Luke Hughes",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-10T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020496/boxscore",
+      "source_type": "official_league",
+      "detail": "1 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
     {
       "status": "READY",
       "player_name": "Kylian Mbappé",
@@ -2878,230 +2990,6 @@
       "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020402/boxscore",
       "source_type": "official_league",
       "detail": "0 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Clayton Diandy",
-      "sport": "football",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T17:30:00+00:00",
-      "observed_at": null,
-      "source_name": "ESPN matchstatistik",
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-      "source_type": "sports_statistics",
-      "detail": "2 mål i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Alex Killorn",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T03:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020398/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Mikael Granlund",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T03:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020398/boxscore",
-      "source_type": "official_league",
-      "detail": "0 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Roman Kantserov",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T02:40:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020399/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Martin Necas",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T02:30:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020397/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Devon Toews",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T02:30:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020397/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Cale Makar",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T02:30:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020397/boxscore",
-      "source_type": "official_league",
-      "detail": "0 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Blake Coleman",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T01:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020396/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Viktor Arvidsson",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T00:30:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020394/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Emmitt Finnie",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T00:30:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020394/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Kyle Connor",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T00:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020386/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Brandon Bussi",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T00:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020388/boxscore",
-      "source_type": "official_league",
-      "detail": "32 räddningar, 97.0% och seger",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 32
-    },
-    {
-      "status": "READY",
-      "player_name": "Brad Marchand",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T00:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020389/boxscore",
-      "source_type": "official_league",
-      "detail": "0 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Alex Tuch",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-11-26T00:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020392/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
       "ranking_before": null,
       "ranking_after": null,
       "metric_before": null,
