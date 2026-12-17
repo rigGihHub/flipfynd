@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T14:23:02.347839+00:00",
+  "checked_at": "2026-12-17T22:49:03.755208+00:00",
   "sources": [
     {
       "name": "ESPN eng.1 2026-12-17",
@@ -147,6 +147,22 @@
     }
   ],
   "events": [
+    {
+      "status": "READY",
+      "player_name": "Youssef En-Nesyri",
+      "sport": "football",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-17T14:45:00+00:00",
+      "observed_at": null,
+      "source_name": "ESPN matchstatistik",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261217&limit=100",
+      "source_type": "sports_statistics",
+      "detail": "2 mål i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
     {
       "status": "READY",
       "player_name": "Nicolas Roy",
@@ -2898,22 +2914,6 @@
       "ranking_after": null,
       "metric_before": null,
       "metric_after": 40
-    },
-    {
-      "status": "READY",
-      "player_name": "Gabriel Martinelli",
-      "sport": "football",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-03T17:30:00+00:00",
-      "observed_at": null,
-      "source_name": "ESPN matchstatistik",
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-      "source_type": "sports_statistics",
-      "detail": "2 mål i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
     }
   ]
 }
