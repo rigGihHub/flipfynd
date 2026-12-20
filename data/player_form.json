@@ -1,6 +1,10 @@
 {
-  "checked_at": "2026-12-19T22:10:50.008641+00:00",
+  "checked_at": "2026-12-20T13:21:11.245267+00:00",
   "sources": [
+    {
+      "name": "ESPN eng.1 2026-12-20",
+      "ok": true
+    },
     {
       "name": "ESPN eng.1 2026-12-19",
       "ok": true
@@ -14,7 +18,7 @@
       "ok": true
     },
     {
-      "name": "ESPN eng.1 2026-12-16",
+      "name": "ESPN esp.1 2026-12-20",
       "ok": true
     },
     {
@@ -30,7 +34,7 @@
       "ok": true
     },
     {
-      "name": "ESPN esp.1 2026-12-16",
+      "name": "ESPN ger.1 2026-12-20",
       "ok": true
     },
     {
@@ -46,7 +50,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ger.1 2026-12-16",
+      "name": "ESPN ita.1 2026-12-20",
       "ok": true
     },
     {
@@ -62,7 +66,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ita.1 2026-12-16",
+      "name": "ESPN fra.1 2026-12-20",
       "ok": true
     },
     {
@@ -78,7 +82,7 @@
       "ok": true
     },
     {
-      "name": "ESPN fra.1 2026-12-16",
+      "name": "ESPN uefa.champions 2026-12-20",
       "ok": true
     },
     {
@@ -94,7 +98,7 @@
       "ok": true
     },
     {
-      "name": "ESPN uefa.champions 2026-12-16",
+      "name": "ESPN usa.1 2026-12-20",
       "ok": true
     },
     {
@@ -110,7 +114,7 @@
       "ok": true
     },
     {
-      "name": "ESPN usa.1 2026-12-16",
+      "name": "ESPN ksa.1 2026-12-20",
       "ok": true
     },
     {
@@ -126,7 +130,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ksa.1 2026-12-16",
+      "name": "NHL 2026-12-20",
       "ok": true
     },
     {
@@ -140,13 +144,153 @@
     {
       "name": "NHL 2026-12-17",
       "ok": true
-    },
-    {
-      "name": "NHL 2026-12-16",
-      "ok": true
     }
   ],
   "events": [
+    {
+      "status": "READY",
+      "player_name": "Nikita Kucherov",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020570/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Victor Hedman",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020570/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Dennis Hildeby",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020570/boxscore",
+      "source_type": "official_league",
+      "detail": "33 räddningar, 97.1% och seger",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 33
+    },
+    {
+      "status": "READY",
+      "player_name": "Artemi Panarin",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020572/boxscore",
+      "source_type": "official_league",
+      "detail": "0 mål och 4 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 4
+    },
+    {
+      "status": "READY",
+      "player_name": "Alex Laferriere",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020572/boxscore",
+      "source_type": "official_league",
+      "detail": "3 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Valeri Nichushkin",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020572/boxscore",
+      "source_type": "official_league",
+      "detail": "0 mål och 4 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 4
+    },
+    {
+      "status": "READY",
+      "player_name": "Kirill Kaprizov",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020573/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Wyatt Johnston",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020574/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "John Marino",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-19T20:30:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020569/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
     {
       "status": "READY",
       "player_name": "Raphinha",
@@ -2558,54 +2702,6 @@
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206&limit=100",
       "source_type": "sports_statistics",
       "detail": "2 mål i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Wyatt Johnston",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-06T03:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020475/boxscore",
-      "source_type": "official_league",
-      "detail": "0 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Mikko Rantanen",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-06T03:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020475/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Will Cuylle",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-06T00:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020470/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
       "ranking_before": null,
       "ranking_after": null,
       "metric_before": null,
