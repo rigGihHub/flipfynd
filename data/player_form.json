@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T14:47:39.904106+00:00",
+  "checked_at": "2026-12-25T23:26:21.763320+00:00",
   "sources": [
     {
       "name": "ESPN eng.1 2026-12-25",
@@ -2130,38 +2130,6 @@
       "ranking_after": null,
       "metric_before": null,
       "metric_after": 33
-    },
-    {
-      "status": "READY",
-      "player_name": "Iker Kortajarena",
-      "sport": "football",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-11T14:50:00+00:00",
-      "observed_at": null,
-      "source_name": "ESPN matchstatistik",
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261211&limit=100",
-      "source_type": "sports_statistics",
-      "detail": "2 mål i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Ollie Watkins",
-      "sport": "football",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-11T14:50:00+00:00",
-      "observed_at": null,
-      "source_name": "ESPN matchstatistik",
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261211&limit=100",
-      "source_type": "sports_statistics",
-      "detail": "2 mål i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
     }
   ]
 }
