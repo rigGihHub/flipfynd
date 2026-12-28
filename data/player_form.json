@@ -1,6 +1,10 @@
 {
-  "checked_at": "2026-12-27T22:53:06.400058+00:00",
+  "checked_at": "2026-12-28T17:51:54.440125+00:00",
   "sources": [
+    {
+      "name": "ESPN eng.1 2026-12-28",
+      "ok": true
+    },
     {
       "name": "ESPN eng.1 2026-12-27",
       "ok": true
@@ -14,7 +18,7 @@
       "ok": true
     },
     {
-      "name": "ESPN eng.1 2026-12-24",
+      "name": "ESPN esp.1 2026-12-28",
       "ok": true
     },
     {
@@ -30,7 +34,7 @@
       "ok": true
     },
     {
-      "name": "ESPN esp.1 2026-12-24",
+      "name": "ESPN ger.1 2026-12-28",
       "ok": true
     },
     {
@@ -46,7 +50,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ger.1 2026-12-24",
+      "name": "ESPN ita.1 2026-12-28",
       "ok": true
     },
     {
@@ -62,7 +66,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ita.1 2026-12-24",
+      "name": "ESPN fra.1 2026-12-28",
       "ok": true
     },
     {
@@ -78,7 +82,7 @@
       "ok": true
     },
     {
-      "name": "ESPN fra.1 2026-12-24",
+      "name": "ESPN uefa.champions 2026-12-28",
       "ok": true
     },
     {
@@ -94,7 +98,7 @@
       "ok": true
     },
     {
-      "name": "ESPN uefa.champions 2026-12-24",
+      "name": "ESPN usa.1 2026-12-28",
       "ok": true
     },
     {
@@ -110,7 +114,7 @@
       "ok": true
     },
     {
-      "name": "ESPN usa.1 2026-12-24",
+      "name": "ESPN ksa.1 2026-12-28",
       "ok": true
     },
     {
@@ -126,7 +130,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ksa.1 2026-12-24",
+      "name": "NHL 2026-12-28",
       "ok": true
     },
     {
@@ -140,13 +144,153 @@
     {
       "name": "NHL 2026-12-25",
       "ok": true
-    },
-    {
-      "name": "NHL 2026-12-24",
-      "ok": true
     }
   ],
   "events": [
+    {
+      "status": "READY",
+      "player_name": "Nathan MacKinnon",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-28T01:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020618/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Leo Carlsson",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-28T01:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020618/boxscore",
+      "source_type": "official_league",
+      "detail": "1 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Wyatt Johnston",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-28T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020615/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Michael DiPietro",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-28T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020616/boxscore",
+      "source_type": "official_league",
+      "detail": "33 räddningar, 97.1% och seger",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 33
+    },
+    {
+      "status": "READY",
+      "player_name": "Semyon Varlamov",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-28T00:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020617/boxscore",
+      "source_type": "official_league",
+      "detail": "30 räddningar, 96.8% och seger",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 30
+    },
+    {
+      "status": "READY",
+      "player_name": "Leon Draisaitl",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-27T23:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020613/boxscore",
+      "source_type": "official_league",
+      "detail": "0 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Vasily Podkolzin",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-27T23:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020613/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
+    {
+      "status": "READY",
+      "player_name": "Connor McDavid",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-27T23:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020613/boxscore",
+      "source_type": "official_league",
+      "detail": "1 mål och 3 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 3
+    },
+    {
+      "status": "READY",
+      "player_name": "Matthew Knies",
+      "sport": "hockey",
+      "event_type": "performance_breakout",
+      "occurred_at": "2026-12-27T23:00:00+00:00",
+      "observed_at": null,
+      "source_name": "NHL matchstatistik",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020613/boxscore",
+      "source_type": "official_league",
+      "detail": "2 mål och 2 poäng i en avslutad match",
+      "ranking_before": null,
+      "ranking_after": null,
+      "metric_before": null,
+      "metric_after": 2
+    },
     {
       "status": "READY",
       "player_name": "Frank Nazar",
@@ -1746,70 +1890,6 @@
       "ranking_after": null,
       "metric_before": null,
       "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Brayden Point",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-14T01:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020530/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 4 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 4
-    },
-    {
-      "status": "READY",
-      "player_name": "Gage Goncalves",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-14T01:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020530/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "John Carlson",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-14T01:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020530/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Leo Carlsson",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-14T00:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020529/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
     }
   ]
 }
