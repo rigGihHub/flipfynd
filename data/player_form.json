@@ -1,6 +1,10 @@
 {
-  "checked_at": "2026-12-28T17:51:54.440125+00:00",
+  "checked_at": "2026-12-29T02:24:52.664581+00:00",
   "sources": [
+    {
+      "name": "ESPN eng.1 2026-12-29",
+      "ok": true
+    },
     {
       "name": "ESPN eng.1 2026-12-28",
       "ok": true
@@ -14,7 +18,7 @@
       "ok": true
     },
     {
-      "name": "ESPN eng.1 2026-12-25",
+      "name": "ESPN esp.1 2026-12-29",
       "ok": true
     },
     {
@@ -30,7 +34,7 @@
       "ok": true
     },
     {
-      "name": "ESPN esp.1 2026-12-25",
+      "name": "ESPN ger.1 2026-12-29",
       "ok": true
     },
     {
@@ -46,7 +50,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ger.1 2026-12-25",
+      "name": "ESPN ita.1 2026-12-29",
       "ok": true
     },
     {
@@ -62,7 +66,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ita.1 2026-12-25",
+      "name": "ESPN fra.1 2026-12-29",
       "ok": true
     },
     {
@@ -78,7 +82,7 @@
       "ok": true
     },
     {
-      "name": "ESPN fra.1 2026-12-25",
+      "name": "ESPN uefa.champions 2026-12-29",
       "ok": true
     },
     {
@@ -94,7 +98,7 @@
       "ok": true
     },
     {
-      "name": "ESPN uefa.champions 2026-12-25",
+      "name": "ESPN usa.1 2026-12-29",
       "ok": true
     },
     {
@@ -110,7 +114,7 @@
       "ok": true
     },
     {
-      "name": "ESPN usa.1 2026-12-25",
+      "name": "ESPN ksa.1 2026-12-29",
       "ok": true
     },
     {
@@ -126,7 +130,7 @@
       "ok": true
     },
     {
-      "name": "ESPN ksa.1 2026-12-25",
+      "name": "NHL 2026-12-29",
       "ok": true
     },
     {
@@ -139,10 +143,6 @@
     },
     {
       "name": "NHL 2026-12-26",
-      "ok": true
-    },
-    {
-      "name": "NHL 2026-12-25",
       "ok": true
     }
   ],
@@ -1820,70 +1820,6 @@
       "observed_at": null,
       "source_name": "NHL matchstatistik",
       "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020535/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Dmitri Simashev",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-15T02:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020534/boxscore",
-      "source_type": "official_league",
-      "detail": "2 mål och 2 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 2
-    },
-    {
-      "status": "READY",
-      "player_name": "Dylan Larkin",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-15T00:30:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020533/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Zach Benson",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-14T19:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020531/boxscore",
-      "source_type": "official_league",
-      "detail": "1 mål och 3 poäng i en avslutad match",
-      "ranking_before": null,
-      "ranking_after": null,
-      "metric_before": null,
-      "metric_after": 3
-    },
-    {
-      "status": "READY",
-      "player_name": "Tim Stützle",
-      "sport": "hockey",
-      "event_type": "performance_breakout",
-      "occurred_at": "2026-12-14T19:00:00+00:00",
-      "observed_at": null,
-      "source_name": "NHL matchstatistik",
-      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020531/boxscore",
       "source_type": "official_league",
       "detail": "2 mål och 2 poäng i en avslutad match",
       "ranking_before": null,
